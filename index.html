@@ -1,1 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Novel Symbolic Ltd - Sanctuary V3</title>
+  <style>
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;margin:0;color:#0a0a0a;line-height:1.55}
+    header{padding:36px 20px;border-bottom:1px solid #eee}
+    main{max-width:880px;margin:0 auto;padding:24px}
+    h1{margin:0 0 6px 0;font-size:28px}
+    .tag{display:inline-block;font-size:12px;padding:2px 8px;border:1px solid #ddd;border-radius:999px;margin-right:8px}
+    pre{background:#fafafa;border:1px solid #eee;padding:12px;overflow:auto}
+    ul{margin-top:6px}
+    footer{margin:40px 0 24px 0;text-align:center;color:#666;font-size:14px}
+    a{color:#0b62d6;text-decoration:none} a:hover{text-decoration:underline}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Novel Symbolic Ltd - Sanctuary V3</h1>
+    <div>
+      <span class="tag">AI Safety</span>
+      <span class="tag">Bounded Recursion</span>
+      <span class="tag">Reproducibility</span>
+    </div>
+  </header>
+
+  <main>
+    <h2>Scaling Benchmarks</h2>
+    <p>Public, reproducible runs with SHA-verified artifacts. CPU benches unless stated.</p>
+
+    <h3>Latest Post</h3>
+    <ul>
+      <li><strong>10M nodes / 200k epochs</strong> (seed 914) — drift→0, coherence/stability/RSI→1</li>
+      <li><strong>40M nodes / 400k epochs</strong> (seed 8376) — converging; equilibrium pending extended epochs</li>
+    </ul>
+
+    <h3>Artifacts</h3>
+    <p>We publish plots and CSV hashes (short form) on X. Full CSVs available on request while we finish the
+       validation harness packaging.</p>
+    <pre>
+CSV: results/sanctuary_scaling_20251103_232852.csv
+SHA-256 (short): 1611f3af2a8a...
+    </pre>
+
+    <h3>White Paper</h3>
+    <p><a href="whitepaper/novel-symbolic-sanctuary-v3.txt">Sanctuary V3 — Bounded Recursion Verification (txt)</a></p>
+
+    <h3>Contact</h3>
+    <p>Email: hello@novelsymbolic.com</p>
+  </main>
+
+  <footer>© Novel Symbolic Ltd</footer>
+</body>
+</html>
 
